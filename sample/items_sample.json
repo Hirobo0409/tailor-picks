@@ -1,0 +1,7 @@
+[
+ {"code":"sample:1","name":"【見本】馬毛ブラシ 天然毛 靴用","price":1980,"url":"https://example.com/sample1","is_affiliate":true,"image":null,"shop":"見本ショップA","review_count":120,"review_average":4.5,"caption":"見本データです","available":true},
+ {"code":"sample:2","name":"【見本】豚毛ブラシ 仕上げ用","price":2200,"url":"https://example.com/sample2","is_affiliate":true,"image":null,"shop":"見本ショップB","review_count":85,"review_average":4.4,"caption":"見本データです","available":true},
+ {"code":"sample:3","name":"【見本】乳化性クリーム ニュートラル","price":1320,"url":"https://example.com/sample3","is_affiliate":true,"image":null,"shop":"見本ショップA","review_count":300,"review_average":4.6,"caption":"見本データです","available":true},
+ {"code":"sample:4","name":"【見本】リムーバー（汚れ落とし）","price":1100,"url":"https://example.com/sample4","is_affiliate":true,"image":null,"shop":"見本ショップC","review_count":210,"review_average":4.5,"caption":"見本データです","available":true},
+ {"code":"sample:5","name":"【見本】木製シューツリー","price":3850,"url":"https://example.com/sample5","is_affiliate":true,"image":null,"shop":"見本ショップD","review_count":95,"review_average":4.3,"caption":"見本データです","available":true}
+]

@@ -1,0 +1,26 @@
+# 記事のテーマ一覧。上から順に、まだ書いていないものを1本ずつ書く。
+# keyword: 楽天で検索する言葉 / angle: テーラーとして何を基準に選ぶか
+- slug: shoe-care-set
+  title: 革靴の手入れ道具、最初にそろえる5点
+  keyword: 靴磨き セット 馬毛ブラシ
+  angle: 毛の質、ブラシの柄の持ちやすさ、クリームが革の色に合うか
+- slug: suit-hanger
+  title: スーツの肩を崩さないハンガーの選び方
+  keyword: スーツ ハンガー 木製 肩幅
+  angle: 肩先の厚み、肩幅との合わせ方、パンツの掛け方
+- slug: clothes-brush
+  title: 洋服ブラシは豚毛か馬毛か
+  keyword: 洋服ブラシ 天然毛
+  angle: 生地の種類（ウール・カシミヤ・ツイード）ごとの向き不向き
+- slug: business-shirt-fabric
+  title: ビジネスシャツの生地、ブロードとオックスフォードの違い
+  keyword: ワイシャツ 綿100% 形態安定
+  angle: 番手、織り、襟の芯地、形態安定加工の着心地
+- slug: garment-bag
+  title: 出張でスーツをしわにしないガーメントバッグ
+  keyword: ガーメントバッグ スーツ 出張
+  angle: 畳み方、肩の当たり、機内への持ち込み
+- slug: steam-iron
+  title: スーツのしわ取りに使える衣類スチーマー
+  keyword: 衣類スチーマー ハンガーショット
+  angle: 蒸気量、ウールへの当て方、テカリを出さない使い方

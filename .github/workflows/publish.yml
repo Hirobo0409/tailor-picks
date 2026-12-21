@@ -1,0 +1,32 @@
+name: publish
+# 火・金 朝7時（日本時間）に1本書いて公開する。手動でも動かせる。
+on:
+  schedule:
+    - cron: "0 22 * * 1,4"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: 記事を1本作る
+        env:
+          RAKUTEN_APPLICATION_ID: ${{ secrets.RAKUTEN_APPLICATION_ID }}
+          RAKUTEN_ACCESS_KEY: ${{ secrets.RAKUTEN_ACCESS_KEY }}
+          RAKUTEN_AFFILIATE_ID: ${{ secrets.RAKUTEN_AFFILIATE_ID }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SITE_ORIGIN: ${{ vars.SITE_ORIGIN }}
+        run: python src/run.py
+      - name: 公開（docs/ をコミット）
+        run: |
+          git config user.name "publish-bot"
+          git config user.email "publish-bot@users.noreply.github.com"
+          git add content docs
+          git diff --cached --quiet || git commit -m "記事を追加 $(date +%F)"
+          git push

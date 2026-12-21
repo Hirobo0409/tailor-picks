@@ -1,0 +1,4 @@
+anthropic>=1.0
+requests>=2.32
+markdown>=3.6
+PyYAML>=6.0
